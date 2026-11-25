@@ -25,6 +25,7 @@
 | 06:10 | antigravity | 用的是上游镜像，不在这里打包 |
 | 06:20 | resin | 用的是上游镜像，不在这里打包 |
 | 06:30 | aimilivpn | 没有对应的个人 fork 打包 |
+| 06:45 | trae2api-cn | 本仓库每天 21:40 合并 autumnsentiment/Trae2api-cn 并点一次镜像。服务器核对已投递镜像，不在机器上编译 |
 
 没有排进早上拉取的仓库也是每天一次：`goo-tool-wx` 20:17，`goo-auto-basic` 20:37，`grok-register` 20:47，`goo-register-hub` 20:57。
 
@@ -40,6 +41,8 @@
 `grok-register` 使用 `GROK_REGISTER_REPOSITORY` 和 `GROK_REGISTER_DEPLOY_KEY`，上游是 `kaibush/grok-register`。它的 `git_ref` 是 `main`。注册机主分支已经回到 v1.0.14 并保留成功率修复，上游合并进这条 main，不要再改到 `codex/upstream-upgrade`。
 `goo-tool-wx` 使用 `GOO_TOOL_WX_REPOSITORY` 和 `GOO_TOOL_WX_DEPLOY_KEY`，上游是 `Prometheus-first/helper` 的 `main`。
 `chatgpt2api` 使用 `CHATGPT2API_REPOSITORY` 和 `CHATGPT2API_DEPLOY_KEY`，上游是 `yukkcat/chatgpt2api` 的 `main`。镜像由私人仓库在 `ghcr-build` 上编译为 `linux/amd64`，再投递到服务器。
+
+`trae2api-cn` 使用 `TRAE2API_CN_REPOSITORY` 和 `TRAE2API_CN_DEPLOY_KEY`，上游是 `autumnsentiment/Trae2api-cn` 的 `main`。镜像由私人仓库在 `ghcr-build` 上编译为 `linux/amd64`，再投递到服务器。
 
 `goo-register-hub` 使用 `GOO_REGISTER_HUB_REPOSITORY` 和 `GOO_REGISTER_HUB_DEPLOY_KEY`，上游是 `waw666waw666/RegisterHub` 的 `main`。只合并，不打包。
 

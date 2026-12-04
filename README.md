@@ -22,6 +22,7 @@
 | 07:00 | workbuddy | 本仓库每天 21:10 排一次合并和打包。GitHub 会晚点跑，服务器 07:00 再换容器。 |
 | 05:40 | grok2api | 个人 fork 自己每天 03:10 同步一次。服务器只 `docker pull`，然后 `up --no-build` |
 | 05:50 | chatgpt2api | 本仓库每天 21:25 合并 yukkcat/chatgpt2api 并点一次镜像。服务器核对已投递镜像，不在机器上编译 |
+| 06:00 | codex-proxy-rs | 本仓库每天 21:00 合并 zyycn/codex-proxy-rs 并点一次镜像。服务器核对已投递镜像，不在机器上编译 |
 | 06:10 | antigravity | 用的是上游镜像，不在这里打包 |
 | 06:20 | resin | 用的是上游镜像，不在这里打包 |
 | 06:30 | aimilivpn | 没有对应的个人 fork 打包 |
@@ -43,6 +44,8 @@
 `chatgpt2api` 使用 `CHATGPT2API_REPOSITORY` 和 `CHATGPT2API_DEPLOY_KEY`，上游是 `yukkcat/chatgpt2api` 的 `main`。镜像由私人仓库在 `ghcr-build` 上编译为 `linux/amd64`，再投递到服务器。
 
 `trae2api-cn` 使用 `TRAE2API_CN_REPOSITORY` 和 `TRAE2API_CN_DEPLOY_KEY`，上游是 `autumnsentiment/Trae2api-cn` 的 `main`。镜像由私人仓库在 `ghcr-build` 上编译为 `linux/amd64`，再投递到服务器。
+
+`codex-proxy-rs` 使用 `CODEX_PROXY_RS_REPOSITORY` 和 `CODEX_PROXY_RS_DEPLOY_KEY`，上游是 `zyycn/codex-proxy-rs` 的 `main`。fork 在 `ghcr-build` 上编译为 `linux/amd64`，再投递到服务器。
 
 `goo-register-hub` 使用 `GOO_REGISTER_HUB_REPOSITORY` 和 `GOO_REGISTER_HUB_DEPLOY_KEY`，上游是 `waw666waw666/RegisterHub` 的 `main`。只合并，不打包。
 
